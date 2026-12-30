@@ -1,4 +1,4 @@
-# Concerted Abduction
+# DST-LM
 
 Research project combining outputs from multiple LLMs using Dempster-Shafer Theory (belief functions) to synthesize conclusions from conflicting or overlapping model responses. Domain focus is medical diagnosis.
 
